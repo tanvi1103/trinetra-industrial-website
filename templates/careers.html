@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="careers-page">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h5 class="section-title">
+JOIN OUR TEAM
+</h5>
+
+<h1>
+Career Opportunities
+</h1>
+
+<p>
+Submit your details and resume to join our industrial execution team.
+</p>
+
+</div>
+
+<div class="row justify-content-center">
+
+<div class="col-lg-8">
+
+<div class="career-form">
+
+<form method="POST"
+enctype="multipart/form-data">
+
+{% csrf_token %}
+
+<input type="text"
+name="name"
+class="form-control"
+placeholder="Full Name">
+
+<input type="text"
+name="phone"
+class="form-control"
+placeholder="Phone Number">
+
+<input type="email"
+name="email"
+class="form-control"
+placeholder="Email Address">
+
+<input type="text"
+name="skill"
+class="form-control"
+placeholder="Skill / Experience">
+
+<input type="file"
+name="resume"
+class="form-control">
+
+<button class="btn-orange">
+
+Apply Now
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+{% endblock %}

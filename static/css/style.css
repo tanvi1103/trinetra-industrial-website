@@ -1,0 +1,339 @@
+/* =========================================
+GLOBAL
+========================================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:#f5f7fa;
+padding-top:140px;
+}
+
+/* =========================================
+NAVBAR
+========================================= */
+
+.navbar{
+background:#ffffff;
+height:140px;
+box-shadow:0 3px 15px rgba(0,0,0,0.08);
+}
+
+.navbar-brand{
+display:flex;
+align-items:center;
+gap:15px;
+text-decoration:none;
+}
+
+.company-logo{
+height:120px;
+width:auto;
+object-fit:contain;
+}
+
+.company-title h1{
+margin:0;
+font-size:42px;
+font-weight:900;
+color:#001B44;
+}
+
+.company-title p{
+margin:0;
+font-size:14px;
+font-weight:700;
+color:#FF8C00;
+}
+
+.nav-link{
+color:#001B44 !important;
+font-weight:700;
+margin-left:15px;
+}
+
+.nav-link:hover{
+color:#FF8C00 !important;
+}
+
+/* =========================================
+BUTTONS
+========================================= */
+
+.btn-orange,
+.quote-btn{
+background:#FF8C00;
+color:white !important;
+padding:12px 28px;
+border-radius:6px;
+font-weight:bold;
+text-decoration:none;
+display:inline-block;
+border:none;
+}
+
+.btn-orange:hover,
+.quote-btn:hover{
+background:#e67700;
+color:white;
+}
+
+/* =========================================
+HERO
+========================================= */
+
+.landing-hero{
+background:
+linear-gradient(
+rgba(0,27,68,.90),
+rgba(0,27,68,.75)),
+url('../images/hero.jpeg');
+
+background-size:cover;
+background-position:center;
+padding:120px 0;
+color:white;
+}
+
+.hero-left h1{
+font-size:58px;
+font-weight:900;
+}
+
+.hero-left h2{
+font-size:58px;
+font-weight:900;
+color:#FF8C00;
+}
+
+.hero-left p{
+font-size:18px;
+line-height:32px;
+margin-bottom:25px;
+}
+
+.hero-worker{
+max-height:500px;
+}
+
+/* =========================================
+SECTION TITLE
+========================================= */
+
+.section-title{
+color:#FF8C00;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+/* =========================================
+SERVICE STRIP
+========================================= */
+
+.service-strip{
+background:#001B44;
+padding:25px 0;
+}
+
+.strip-box{
+text-align:center;
+}
+
+.strip-box img{
+width:70px;
+height:70px;
+border-radius:50%;
+border:3px solid #FF8C00;
+object-fit:cover;
+margin-bottom:10px;
+}
+
+.strip-box h5{
+color:white;
+font-size:14px;
+}
+
+/* =========================================
+ABOUT
+========================================= */
+
+.about-section,
+.about-page{
+padding:100px 0;
+background:white;
+}
+
+.about-img,
+.about-main-img{
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.10);
+}
+
+.about-box{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+/* =========================================
+SERVICES
+========================================= */
+
+.services-page{
+padding:100px 0;
+}
+
+.service-detail-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+height:100%;
+}
+
+.service-detail-card img{
+height:250px;
+width:100%;
+object-fit:cover;
+}
+
+.service-content{
+padding:25px;
+}
+
+/* =========================================
+PROJECTS
+========================================= */
+
+.projects-page{
+padding:100px 0;
+}
+
+.project-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+height:100%;
+}
+
+.project-card img{
+height:250px;
+width:100%;
+object-fit:cover;
+}
+
+.project-content{
+padding:25px;
+}
+
+/* =========================================
+CONTACT + CAREERS
+========================================= */
+
+.contact-section,
+.careers-page{
+padding:100px 0;
+}
+
+.form-control{
+padding:14px;
+margin-bottom:15px;
+border-radius:8px;
+}
+
+.career-form{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* =========================================
+FOOTER
+========================================= */
+
+.footer{
+background:#001B44;
+padding:70px 0 20px;
+color:white;
+}
+
+.footer h3,
+.footer h4{
+color:#FF8C00;
+}
+
+.footer a{
+color:#ddd;
+text-decoration:none;
+}
+
+.footer ul{
+list-style:none;
+padding:0;
+}
+
+/* =========================================
+WHATSAPP
+========================================= */
+
+.whatsapp-float{
+position:fixed;
+bottom:25px;
+right:25px;
+width:60px;
+height:60px;
+background:#25D366;
+color:white;
+font-size:30px;
+text-align:center;
+line-height:60px;
+border-radius:50%;
+text-decoration:none;
+z-index:999;
+}
+
+/* =========================================
+RESPONSIVE
+========================================= */
+
+@media(max-width:991px){
+
+body{
+padding-top:100px;
+}
+
+.navbar{
+height:auto;
+padding:10px;
+}
+
+.company-logo{
+height:80px;
+}
+
+.company-title h1{
+font-size:24px;
+}
+
+.company-title p{
+font-size:10px;
+}
+
+.hero-left{
+text-align:center;
+}
+
+.hero-left h1,
+.hero-left h2{
+font-size:36px;
+}
+
+}

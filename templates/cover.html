@@ -1,0 +1,131 @@
+```html
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>TRINETRA Company Profile</title>
+
+<link rel="stylesheet"
+href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+
+<section class="cover-page">
+
+<div class="cover-overlay">
+
+<!-- LEFT SIDE -->
+
+<div class="cover-left">
+
+<img src="{% static 'images/logo.png' %}"
+class="cover-logo">
+
+<h2>
+INTEGRATED PROJECTS & SERVICES
+</h2>
+
+<h3>
+Vision. Strength. Execution.
+</h3>
+
+<p>
+INDUSTRIAL PROJECT SOLUTIONS
+</p>
+
+<div class="cover-services">
+
+<!-- SERVICE 1 -->
+
+<div class="service-item">
+
+<img src="{% static 'images/manpower.jpeg' %}">
+
+<span>
+MANPOWER SUPPORT
+</span>
+
+</div>
+
+<!-- SERVICE 2 -->
+
+<div class="service-item">
+
+<img src="{% static 'images/fabrication.jpeg' %}">
+
+<span>
+FABRICATION SERVICES
+</span>
+
+</div>
+
+<!-- SERVICE 3 -->
+
+<div class="service-item">
+
+<img src="{% static 'images/pipeline.jpeg' %}">
+
+<span>
+PIPELINE WORKS
+</span>
+
+</div>
+
+<!-- SERVICE 4 -->
+
+<div class="service-item">
+
+<img src="{% static 'images/shutdown.jpeg' %}">
+
+<span>
+SHUTDOWN & MAINTENANCE
+</span>
+
+</div>
+
+<!-- SERVICE 5 -->
+
+<div class="service-item">
+
+<img src="{% static 'images/industry.jpeg' %}">
+
+<span>
+INDUSTRIAL PROJECTS
+</span>
+
+</div>
+
+</div>
+
+<h4>
+BUILDING INDUSTRIAL STRENGTH THROUGH RELIABLE EXECUTION
+</h4>
+
+</div>
+
+<!-- RIGHT SIDE -->
+
+<div class="cover-right">
+
+<img src="{% static 'images/hero.jpeg' %}"
+class="cover-bg">
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
+```

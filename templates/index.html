@@ -1,0 +1,201 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+
+<section class="landing-hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-7">
+
+<h5 class="section-title">
+TRINETRA INDUSTRIAL SERVICES
+</h5>
+
+<h1>
+BUILDING INDUSTRIAL STRENGTH
+</h1>
+
+<h2>
+THROUGH RELIABLE EXECUTION
+</h2>
+
+<p>
+
+Providing professional industrial manpower,
+pipeline installation,
+shutdown maintenance,
+welding & fabrication and complete project execution services.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="/services/"
+class="btn-orange">
+
+OUR SERVICES
+
+</a>
+
+<a href="/contact/"
+class="btn btn-outline-light ms-3">
+
+CONTACT US
+
+</a>
+
+</div>
+
+</div>
+
+<div class="col-lg-5 text-center">
+
+<img src="{% static 'images/team.jpeg' %}"
+class="hero-worker img-fluid">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES STRIP -->
+
+<section class="service-strip">
+
+<div class="container">
+
+<div class="row text-center">
+
+<div class="col-md">
+
+<div class="strip-box">
+
+<img src="{% static 'images/manpower.jpeg' %}">
+
+<h5>MANPOWER SUPPORT</h5>
+
+</div>
+
+</div>
+
+<div class="col-md">
+
+<div class="strip-box">
+
+<img src="{% static 'images/welding.jpeg' %}">
+
+<h5>WELDING WORKS</h5>
+
+</div>
+
+</div>
+
+<div class="col-md">
+
+<div class="strip-box">
+
+<img src="{% static 'images/pipeline.jpeg' %}">
+
+<h5>PIPELINE WORKS</h5>
+
+</div>
+
+</div>
+
+<div class="col-md">
+
+<div class="strip-box">
+
+<img src="{% static 'images/shutdown.jpeg' %}">
+
+<h5>SHUTDOWN MAINTENANCE</h5>
+
+</div>
+
+</div>
+
+<div class="col-md">
+
+<div class="strip-box">
+
+<img src="{% static 'images/industry.jpeg' %}">
+
+<h5>INDUSTRIAL PROJECTS</h5>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section class="about-section">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<img src="{% static 'images/about.jpeg' %}"
+class="about-img img-fluid">
+
+</div>
+
+<div class="col-lg-6">
+
+<h5 class="section-title">
+ABOUT US
+</h5>
+
+<h1>
+Trusted Industrial Execution Partner
+</h1>
+
+<p>
+
+TRINETRA Integrated Projects & Services delivers quality
+industrial solutions through skilled manpower,
+fabrication support,
+shutdown maintenance,
+pipeline installation and project execution.
+
+</p>
+
+<p>
+
+Our experienced teams focus on safety,
+quality and timely completion of industrial projects.
+
+</p>
+
+<a href="/about/"
+class="btn-orange">
+
+READ MORE
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+{% endblock %}
