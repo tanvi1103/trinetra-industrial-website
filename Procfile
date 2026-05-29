@@ -1,0 +1,1 @@
+web: gunicorn trinetra.wsgi 
